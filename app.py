@@ -16,6 +16,7 @@ def submit():
     password=request.form.get("password")
     if username=="noman" and password == "123":
         return (render_template("welcome.html"))
+        
     else:
         return ("Invalid Username or Credentials")   
 
